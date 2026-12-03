@@ -9,7 +9,7 @@
 
 **Connect Claude, ChatGPT or Cursor to your WordPress site. Let the AI do real work. Undo is free.**
 
-WPMCP is a free, open source WordPress plugin that turns your site into an MCP server.<br>
+[WPMCP](https://wpmcp-pro.com) is a free, open source WordPress plugin that turns your site into an MCP server.<br>
 Before each supported write it saves a snapshot, so one change or a whole AI session can be rolled back.
 
 [![Latest release](https://img.shields.io/github/v/release/wpmcp/wordpress-mcp?label=latest%20release)](https://github.com/wpmcp/wordpress-mcp/releases/latest)
