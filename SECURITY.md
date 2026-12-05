@@ -1,12 +1,12 @@
 # Security policy
 
-WP MCP hands an AI agent write access to a live WordPress site, so security is the product, not a feature of it. Reports are taken seriously and answered.
+WPMCP hands an AI agent write access to a live WordPress site, so security is the product, not a feature of it. Reports are taken seriously and answered.
 
 ## Reporting a vulnerability
 
 **Do not open a public issue.** Open a private security advisory instead:
 
-https://github.com/wpmcp/wpmcp/security/advisories/new
+https://github.com/wpmcp/wordpress-mcp/security/advisories/new
 
 Please include:
 
