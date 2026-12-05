@@ -6,7 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Do not report a security vulnerability here. Open a private security advisory instead: https://github.com/wpmcp/wordpress-mcp/security/advisories/new
+        Do not report a security vulnerability here. Use **Report a vulnerability** on this repository's Security tab, or see https://github.com/wpmcp/.github/blob/main/SECURITY.md
+        Problems with the WPMCP plugin itself belong in https://github.com/wpmcp/wordpress-mcp/issues
 
   - type: textarea
     id: what-happened
@@ -20,10 +21,10 @@ body:
     id: reproduce
     attributes:
       label: Steps to reproduce
-      description: The ability or admin screen involved, the arguments used, and the exact sequence.
+      description: The exact sequence, commands or files involved.
       placeholder: |
-        1. Call the ability `wpmcp/...` with these arguments
-        2. Open the History screen
+        1. ...
+        2. ...
         3. ...
     validations:
       required: true
@@ -32,61 +33,23 @@ body:
     id: logs
     attributes:
       label: Error output
-      description: PHP errors, the MCP client's error, or the relevant audit log rows. Pasted here it is formatted automatically, no backticks needed.
+      description: Errors or relevant output. Pasted here it is formatted automatically, no backticks needed.
       render: shell
     validations:
       required: false
 
   - type: input
-    id: plugin-version
+    id: version
     attributes:
-      label: Plugin version
-      placeholder: "0.8.0"
-    validations:
-      required: true
-
-  - type: input
-    id: wp-version
-    attributes:
-      label: WordPress version
-      placeholder: "6.9"
-    validations:
-      required: true
-
-  - type: input
-    id: php-version
-    attributes:
-      label: PHP version
-      placeholder: "8.3"
-    validations:
-      required: true
-
-  - type: input
-    id: client
-    attributes:
-      label: MCP client
-      description: Which client, and which auth method (OAuth 2.1 or application password).
-      placeholder: "Claude Code, application password"
+      label: Version
+      description: The release, tag or commit you used.
     validations:
       required: false
-
-  - type: dropdown
-    id: snapshot
-    attributes:
-      label: Did a snapshot get taken for the operation
-      options:
-        - "Yes, and restore worked"
-        - "Yes, but restore did not recover the change"
-        - "No snapshot was recorded"
-        - "Not applicable, this was a read"
-        - "Not sure"
-    validations:
-      required: true
 
   - type: textarea
     id: environment
     attributes:
-      label: Relevant plugins and theme
-      description: Page builder, SEO plugin, forms plugin, and anything else involved in the failing operation.
+      label: Environment
+      description: Operating system, WordPress and PHP versions, AI client, or anything else that matters for this repository.
     validations:
       required: false

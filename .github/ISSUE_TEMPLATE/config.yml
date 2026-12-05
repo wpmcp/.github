@@ -1,11 +1,11 @@
-blank_issues_enabled: false
+blank_issues_enabled: true
 contact_links:
   - name: Report a security vulnerability
-    url: https://github.com/wpmcp/wordpress-mcp/security/advisories/new
+    url: https://github.com/wpmcp/.github/blob/main/SECURITY.md
     about: Report privately through a GitHub security advisory. Never in a public issue.
+  - name: Problem with the WPMCP plugin
+    url: https://github.com/wpmcp/wordpress-mcp/issues
+    about: Bugs and requests for the WPMCP plugin belong in its own repository.
   - name: Documentation
     url: https://wpmcp-pro.com/docs
     about: Setup, connecting an MCP client, the safety model, and the ability reference.
-  - name: Guides and integrations
-    url: https://wpmcp-pro.com/guides
-    about: Per-plugin how-tos and what each integration does and does not cover.
