@@ -61,6 +61,7 @@ See [all integrations](https://wpmcp-pro.com/integrations?utm_source=github&utm_
 |---|---|
 | [wordpress-mcp](https://github.com/wpmcp/wordpress-mcp) | The plugin. Issues, discussions and pull requests go here. |
 | [wordpress-mcp-for-woocommerce](https://github.com/wpmcp/wordpress-mcp-for-woocommerce) | Safe MCP for WooCommerce, a free store-focused edition. |
+| [wordpress-safety-skills](https://github.com/wpmcp/wordpress-safety-skills) | Agent Skills that teach Claude Code, Codex, Cursor and Copilot to change a live WordPress site safely. Work with WP-CLI alone: `npx skills add wpmcp/wordpress-safety-skills` |
 | [.github](https://github.com/wpmcp/.github) | This profile and the org-wide contributing, issue and security templates. |
 
 ## Free and Pro
